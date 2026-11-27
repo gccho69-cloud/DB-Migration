@@ -1,0 +1,6 @@
+build/
+data/
+migstudio.jar
+*.log
+.idea/
+.vscode/
